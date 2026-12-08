@@ -1,8 +1,14 @@
 [Desktop Entry]
 Type=Application
-Name=音签 Melotag
+Name=Melotag
+Name[zh_CN]=音签 Melotag
+Name[zh_TW]=音签 Melotag
+Name[ja]=Melotag
 GenericName=Music Tag Editor
-Comment=跨平台音乐标签编辑器
+Comment=Edit music tags, cover art, and lyrics
+Comment[zh_CN]=编辑音乐标签、封面与歌词
+Comment[zh_TW]=編輯音樂標籤、封面與歌詞
+Comment[ja]=音楽タグ、カバー画像、歌詞を編集
 Exec=Melotag %F
 Icon=melotag
 Terminal=false

@@ -1,34 +1,41 @@
-音签 Melotag 安装说明
-=====================
+Melotag
+-------
 
-跨平台音乐标签编辑器。
+Cross-platform music tag editor for Windows, Linux, and Android.
 
-启动方式
---------
-从开始菜单或桌面快捷方式启动 Melotag。
-本安装包已包含 .NET 运行时，无需另外安装。
+Starting Melotag
+---------------
 
-音频指纹识别
-------------
-AcoustID 指纹识别使用 Windows Media Foundation 解码音频。
-Windows N 版默认不含媒体组件，如该功能不可用，请安装“媒体功能包”
-（Media Feature Pack）。
+Launch Melotag from the Start menu or desktop shortcut.
+This installer includes the .NET runtime.
 
-数据目录
---------
+Audio fingerprinting
+--------------------
+
+AcoustID fingerprinting uses Windows Media Foundation to decode audio.
+Windows N editions do not include the Media Feature Pack by default.
+Install it if AcoustID is unavailable.
+
+Data directory
+--------------
+
 %APPDATA%\Melotag
-可用环境变量 MELOTAG_DATA_DIR 覆盖。
 
-网络
-----
-在线标签匹配、封面、歌词与指纹查询需要网络连接；
-本地编辑与保存可离线完成。
+Set MELOTAG_DATA_DIR to override this location.
 
-卸载
-----
-设置 → 应用 → 已安装的应用 → 音签 Melotag → 卸载。
+Network
+-------
 
-许可证
-------
-MIT License，详见安装目录中的 LICENSE.txt。
-项目主页：https://github.com/zdxiaoda/Melotag
+Online tag matching, cover art, lyrics, and fingerprint lookups require
+an internet connection. Local editing and saving work offline.
+
+Uninstalling
+------------
+
+Open Settings > Apps > Installed apps > Melotag > Uninstall.
+
+License
+-------
+
+MIT License. See LICENSE.txt in the installation directory.
+Project: https://github.com/zdxiaoda/Melotag

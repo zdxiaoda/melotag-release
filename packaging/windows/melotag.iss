@@ -1,4 +1,4 @@
-; 音签 Melotag Windows 安装包（Inno Setup 6.3+）
+; Melotag Windows installer (Inno Setup 6.3+)
 ; 由 .github/workflows/release.yml 在 windows-latest 上调用：
 ;   ISCC.exe /DMyAppVersion=1.7.0 /DMyAppRid=win-x64 /DMyAppArch=x64 packaging\windows\melotag.iss
 ;   ISCC.exe /DMyAppVersion=1.7.0 /DMyAppRid=win-arm64 /DMyAppArch=arm64 packaging\windows\melotag.iss
@@ -16,7 +16,7 @@
   #define MyAppArch "x64"
 #endif
 
-#define MyAppName "音签 Melotag"
+#define MyAppName "Melotag"
 #define MyAppPublisher "zdxiaoda"
 #define MyAppURL "https://github.com/zdxiaoda/Melotag"
 #define MyAppExeName "Melotag.exe"
@@ -49,7 +49,7 @@ ShowLanguageDialog=auto
 
 [Languages]
 ; 只使用 Inno Setup 自带的英文向导，避免 runner 缺少额外语言文件；
-; 应用界面本身仍支持中文 / 日文 / 英文。
+; 应用界面支持简体中文、繁体中文、日文和英文。
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
