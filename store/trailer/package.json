@@ -14,7 +14,7 @@
     "validate": "../trailer/scripts/validate.sh out/*.mp4"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.250",
+    "@remotion/cli": "^4.0.549",
     "@remotion/google-fonts": "^4.0.250",
     "@remotion/media-utils": "^4.0.545",
     "react": "^18.3.1",
