@@ -1,6 +1,6 @@
 # melotag-release
 
-[音签 Melotag](https://github.com/zdxiaoda/Melotag) 的发布配套仓库：各平台打包脚本、Microsoft Store 提交物料，以及用 [Remotion](https://www.remotion.dev/) 纯代码生成的三语商店宣传片。
+[音签 Melotag](https://github.com/zdxiaoda/Melotag) 的发布配套仓库：各平台打包脚本、Microsoft Store 与星火应用商店提交物料，以及用 [Remotion](https://www.remotion.dev/) 纯代码生成的三语商店宣传片。
 
 应用本体在 [zdxiaoda/Melotag](https://github.com/zdxiaoda/Melotag)。
 
@@ -12,9 +12,10 @@ packaging/            # 打包脚本（由主仓库 CI checkout 到 packaging/ �
 ├── linux/            # RPM spec + .desktop
 └── flatpak/          # flatpak-builder 清单
 
-store/                # Microsoft Store 提交物料
+store/                # Microsoft Store 与星火应用商店提交物料
 ├── listing/          # 三语 Store listing 正文（复制源）
 ├── privacy/          # 三语隐私政策（公开 URL 用）
+├── spark/            # 星火应用商店（Spark Store）提交物料与字段对照
 ├── submission/       # 提交核对清单、IARC、认证备注
 ├── images/           # 截图、商店图标、poster/box art/hero
 ├── audio/            # BGM 出处、署名与剪辑命令
