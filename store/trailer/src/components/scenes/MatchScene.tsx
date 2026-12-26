@@ -26,7 +26,7 @@ export const MatchScene: React.FC<{ language: LanguageSpec }> = ({ language }) =
   ];
 
   return (
-    <SceneShell language={language} caption={language.scenes.matching} shot="main" accent="#6E5BF5">
+    <SceneShell language={language} caption={language.scenes.matching} shot="match" accent="#6E5BF5">
       <div
         style={{
           width: 1180,
@@ -161,7 +161,7 @@ export const MatchScene: React.FC<{ language: LanguageSpec }> = ({ language }) =
                       whiteSpace: "nowrap",
                     }}
                   >
-                    {language.ui.matched}
+                    {language.ui.matched} · 92%
                   </div>
                 </div>
               </div>

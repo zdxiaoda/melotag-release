@@ -75,8 +75,8 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
   "zh-CN": {
     code: "zh-CN",
     name: "音签 Melotag",
-    tagline: "本地音乐标签编辑器",
-    chips: "批量匹配 · 封面 · 歌词 · 重命名",
+    tagline: "本地音乐标签与曲库管理",
+    chips: "批量匹配 · 专辑匹配 · 指纹识别 · 重命名",
     fontFamily: '"Noto Sans SC"',
     displayFont: '"Smiley Sans", "Noto Sans SC", sans-serif',
     hook: {
@@ -87,9 +87,9 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
     revealTagline: "让音乐库，井然有序。",
     scenes: {
       importing: "拖入文件或文件夹。",
-      matching: "多源匹配，自动补全。",
+      matching: "多源匹配，置信度把关。",
       tagging: "标签与封面，一次补齐。",
-      lyrics: "歌词时间轴，清楚可控。",
+      lyrics: "歌词时间轴，对齐更清楚。",
       renaming: "重命名，先预览再执行。",
     },
     ui: {
@@ -110,8 +110,8 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
   "ja-JP": {
     code: "ja-JP",
     name: "Melotag",
-    tagline: "ローカル音楽タグエディター",
-    chips: "一括マッチ · カバー画像 · 歌詞 · 名前変更",
+    tagline: "ローカル音楽タグ＆ライブラリ管理",
+    chips: "一括マッチ · アルバム照合 · 指紋マッチ · 名前変更",
     fontFamily: '"Noto Sans JP"',
     displayFont: '"Smiley Sans", "Noto Sans JP", sans-serif',
     hook: {
@@ -122,9 +122,9 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
     revealTagline: "音楽ライブラリに、秩序を。",
     scenes: {
       importing: "ファイルもフォルダーも、ドラッグ。",
-      matching: "複数ソースから、自動マッチ。",
+      matching: "複数ソースから、確信度つきで自動マッチ。",
       tagging: "タグとカバー画像を、一括で。",
-      lyrics: "歌詞のタイムスタンプを、整理。",
+      lyrics: "歌詞のタイムスタンプを、揃えて整理。",
       renaming: "名前変更は、先にプレビュー。",
     },
     ui: {
@@ -145,8 +145,8 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
   "en-US": {
     code: "en-US",
     name: "Melotag",
-    tagline: "Local music tag editor",
-    chips: "Match · cover art · lyrics · rename",
+    tagline: "Local music tag & library manager",
+    chips: "Match · album match · fingerprint · rename",
     fontFamily: '"Noto Sans"',
     displayFont: '"Smiley Sans", "Noto Sans", sans-serif',
     hook: {
@@ -157,9 +157,9 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
     revealTagline: "Order, restored.",
     scenes: {
       importing: "Drop in files or folders.",
-      matching: "Match across music sources.",
+      matching: "Match across sources, scored by confidence.",
       tagging: "Tags and cover art, together.",
-      lyrics: "Lyrics, timestamp by timestamp.",
+      lyrics: "Lyrics timestamps, aligned cleanly.",
       renaming: "Rename, previewed first.",
     },
     ui: {

@@ -40,7 +40,7 @@ npm run validate                           # ffprobe 校验成片
 
 ## 资源
 
-- 截图：`../images/screenshots/<lang>/`（历史采集素材，虚构演示内容）。
+- 截图：`../images/screenshots/<lang>/`（2.0.0 重新采集的虚构演示内容；匹配场景展示 92% 置信度标签）。
 - LOGO：`../images/melotag-logo.png`。
 - 字体：Noto Sans SC/JP/Sans 经 `@remotion/google-fonts` 在线加载（OFL-1.1，不捆绑）；得意黑 Smiley Sans 捆绑在 `public/fonts/`（OFL-1.1，许可文本见 `public/fonts/OFL-1.1.txt`），仅用于营销/展示文字，模拟 UI 文字用思源黑体。
 - BGM：`public/bgm.m4a`，剪辑自 ChiliChill《给你的BGM Vol.1》（本地 WAV → **原曲 0s 起的 50s 段落** → 归一化 -22 LUFS → AAC 192k）。剪辑与署名见 [`../audio/README.md`](../audio/README.md)；**公开使用需注明出处**。
