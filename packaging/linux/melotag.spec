@@ -3,7 +3,7 @@ Version:        __VERSION__
 Release:        1%{?dist}
 Summary:        音签 Melotag - 跨平台音乐标签编辑器
 
-License:        MIT
+License:        MITNC-1.0
 URL:            https://github.com/zdxiaoda/Melotag
 BuildArch:      x86_64
 

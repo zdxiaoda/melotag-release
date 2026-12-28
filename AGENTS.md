@@ -35,7 +35,7 @@ Microsoft Store listing 只保留以下字段，**不提供「详细说明 / Des
 | 搜索关键词 | 7 条，每条 ≤40 字符，不带编号 |
 | 截图说明 | 每张一行，「文件名前缀：描述」；与 `store/images/screenshots/<lang>/` 文件一一对应 |
 | 更新说明（What's New） | **精简且带换行**：每段标题一行，其下每个要点单独一行（中文「· 」开头、日文「・」、英文「• 」）；不要写成整段长文；保留当前版本与历史备用文本（如 2.0.0 / 1.8.2 / 1.7.0）。粘贴到 Partner Center 时不带字段标题行 |
-| 附加系统要求 / 支持 URL / 网站 / 版权 / 开发者 | 按现有口径保持不变（MIT / 2026 zdxiaoda / zdxiaoda / GitHub 链接） |
+| 附加系统要求 / 支持 URL / 网站 / 版权 / 开发者 | 按现有口径保持不变（MIT + NO CLAUDE License (MITNC-1.0) / 2026 zdxiaoda / zdxiaoda / GitHub 链接） |
 
 ### 版本与物料同步
 

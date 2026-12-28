@@ -89,7 +89,7 @@ store/
 | Short description / 简短说明 | §简短说明 | §短い説明 | §Short description | 简中 101、日文 150、英文 250 字符，保持单段 |
 | Product features / 产品功能 | §产品功能（10 条） | §製品の機能（10 項目） | §Product features（10 items） | 固定 10 条、每条精简为单行短句；格式限制按当前实现写（DFF/TTA 不支持，多音轨跳过） |
 | Search terms / 搜索关键词 | §搜索关键词（7 条） | §検索キーワード（7 件） | §Search keywords（7 items） | 以逗号分隔，不带编号 |
-| Copyright / 版权 | §版权 | §著作権 | §Copyright | 三语均不超过 200 字符，MIT / 2026 zdxiaoda |
+| Copyright / 版权 | §版权 | §著作権 | §Copyright | 三语均不超过 200 字符，MIT + NO CLAUDE License (MITNC-1.0) / 2026 zdxiaoda |
 | Developed by / 开发者 | §开发者 | §開発者 | §Developed by | `zdxiaoda` |
 | Screenshots and captions | §截图说明 + 对应 PNG | §スクリーンショットのキャプション + 对应 PNG | §Screenshot captions + 对应 PNG | 每语言 5 张，顺序见第 3 节 |
 | What's new / 更新说明 | §更新说明 | §更新情報 | §What's new | 首次提交可留空；正文含 2.0.0、1.8.2 与 1.7.0 三段备用文本，每段为多行短句（保留换行），全局粘贴时不要带字段标题 |
@@ -152,9 +152,9 @@ store/
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 截图 | `images/screenshots/<lang>/*.png` | 1600×900 | RGB（24 位，不透明） | 176.5–285.1 KiB/张 | 每语言 5 张 | 必需；每语言至少 1 张，本套 5 张 | 对应语言 listing 的截图区 |
 | 商店图标 | `images/logo/app-tile-300x300.png` | 300×300 | RGBA | 33.0 KiB | 1 张 | 必需；Store logo | Partner Center 的 Store logo |
-| Poster | `images/poster/<lang>/poster-720x1080.png` | 720×1080 | RGB | 271.2–284.4 KiB | 3 张 | PC 可选；三语各一张 | 对应语言 listing 的 poster art |
-| Box art | `images/logo/box-art-1080x1080.png` | 1080×1080 | RGB | 244.6 KiB | 1 张 | PC 可选；通用 | 任一/全部语言的 box art |
-| Hero art | `images/hero/super-hero-1920x1080.png` | 1920×1080 | RGB | 332.9 KiB | 1 张 | PC 可选；通用 | 任一/全部语言的 hero art |
+| Poster | `images/poster/<lang>/poster-720x1080.png` | 720×1080 | RGB | 271.4–284.5 KiB | 3 张 | PC 可选；三语各一张 | 对应语言 listing 的 poster art |
+| Box art | `images/logo/box-art-1080x1080.png` | 1080×1080 | RGB | 256.8 KiB | 1 张 | PC 可选；通用 | 任一/全部语言的 box art |
+| Hero art | `images/hero/super-hero-1920x1080.png` | 1920×1080 | RGB | 358.2 KiB | 1 张 | PC 可选；通用 | 任一/全部语言的 hero art |
 
 当前交付图共 21 张：截图 15 张（三语各 5 张）、300×300 商店图标 1 张、box art 1 张、poster 3 张、hero art 1 张。
 

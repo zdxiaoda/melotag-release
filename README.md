@@ -51,6 +51,6 @@ npx remotion still src/index.ts thumb-zh-CN ../trailer/zh-CN/thumbnail-1920x1080
 
 ## 许可说明
 
-- 本仓库内容遵循与主仓库相同的 MIT 许可（品牌资产与商店物料除外，详见对应目录说明）。
+- 本仓库内容遵循与主仓库相同的 MIT + NO CLAUDE License (MITNC-1.0)（品牌资产与商店物料除外，详见对应目录说明）。
 - 宣传片 BGM：ChiliChill《给你的BGM Vol.1》（专辑简介开放各类使用、引用时提及名字），出处见 [store/audio/README.md](store/audio/README.md)。
 - 宣传片使用 [Remotion](https://www.remotion.dev/) 构建：Remotion 对个人与不超过 3 人的团队免费（[Remotion License](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)）。

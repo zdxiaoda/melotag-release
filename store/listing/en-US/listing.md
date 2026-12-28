@@ -12,7 +12,7 @@ Melotag
 
 ## Short description (270 characters max)
 
-Free, open source local music tag editor and library manager. Edit tags, cover art, lyrics, and filenames, with batch and album matching, fingerprint identification, and History restore. Tags stay local; AcoustID sends only fingerprints and duration.
+Free, source-available local music tag editor and library manager. Edit tags, cover art, lyrics, and filenames, with batch and album matching, fingerprint identification, and History restore. Tags stay local; AcoustID sends only fingerprints and duration.
 
 ## Product features (10 items)
 
@@ -33,7 +33,7 @@ music tag editor, MP3 metadata, batch tag matching, album match, lyrics editor, 
 
 ## Copyright
 
-Copyright (c) 2026 zdxiaoda. Licensed under the MIT License.
+Copyright (c) 2026 zdxiaoda. Licensed under the MIT + NO CLAUDE License (MITNC-1.0).
 
 ## Developed by
 

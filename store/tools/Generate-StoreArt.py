@@ -641,26 +641,15 @@ def _tile_mask(size: int, hole: bool = True) -> Image.Image:
 
 
 def raster_mark(size: int) -> Image.Image:
-    """The 512px SVG geometry, re-rendered crisp at any size."""
+    """Resize the repository 512px logo; keeps the six-color brand gradient in sync."""
     size = max(8, int(round(size)))
-    ss = 3 if size <= 420 else 2
-    S = size * ss
-    grad = diag_gradient(S, S, PURPLE, CYAN, (0.15, 0.0), (0.85, 1.0)).convert("RGBA")
-    mask = _tile_mask(S)
-    mark = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    mark.paste(grad, (0, 0), mask)
-
-    d = ImageDraw.Draw(mark)
-    bars = (
-        (153.6, 210.0, 55.3, 169.0),
-        (240.9, 153.6, 55.3, 281.6),
-        (328.3, 187.9, 55.3, 213.0),
-    )
-    for bx, by, bw, bh in bars:
-        x0, y0 = bx / 512.0 * S, by / 512.0 * S
-        x1, y1 = (bx + bw) / 512.0 * S, (by + bh) / 512.0 * S
-        d.rounded_rectangle((x0, y0, x1, y1), radius=(bw / 2.0) / 512.0 * S, fill=(255, 255, 255, 255))
-    return mark.resize((size, size), Image.Resampling.LANCZOS)
+    if not SOURCE_LOGO.exists():
+        raise SystemExit(f"Missing source logo: {SOURCE_LOGO}")
+    with Image.open(SOURCE_LOGO) as source:
+        mark = source.convert("RGBA")
+    if mark.size != (size, size):
+        mark = mark.resize((size, size), Image.Resampling.LANCZOS)
+    return mark
 
 
 def add_mark(

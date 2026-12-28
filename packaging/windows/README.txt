@@ -37,5 +37,5 @@ Open Settings > Apps > Installed apps > Melotag > Uninstall.
 License
 -------
 
-MIT License. See LICENSE.txt in the installation directory.
+MIT + NO CLAUDE License (MITNC-1.0). See LICENSE.txt in the installation directory.
 Project: https://github.com/zdxiaoda/Melotag

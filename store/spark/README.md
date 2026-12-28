@@ -50,7 +50,7 @@
 
 | 标签 | 值 | 本次是否勾选 | 说明 |
 | --- | --- | --- | --- |
-| 社区开发 | community | 勾选 | 开源 MIT 项目，GitHub 仓库地址 https://github.com/zdxiaoda/Melotag |
+| 社区开发 | community | 勾选 | 源码公开项目（MIT + NO CLAUDE License，MITNC-1.0），GitHub 仓库地址 https://github.com/zdxiaoda/Melotag |
 | Ubuntu | ubuntu | 实测后勾选 | 表示在 Ubuntu 22.04 上测试通过；未测就不要勾 |
 | Debian | debian | 实测后勾选 | 表示在 Debian stable 上测试通过；未测就不要勾 |
 | deepin | deepin | 实测后勾选 | 表示在 deepin 23 上测试通过；未测就不要勾 |

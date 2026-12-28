@@ -104,7 +104,7 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
       headline: "本地编辑，批量整理。",
       sub: "标签本地读写 · 在线匹配不上传音频",
     },
-    endLine: "开源免费 · 跨平台",
+    endLine: "源码公开 · 免费 · 跨平台",
     url: "github.com/zdxiaoda/Melotag",
   },
   "ja-JP": {
@@ -139,7 +139,7 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
       headline: "ローカルで編集、一括で整理。",
       sub: "タグは端末内で読み書き · オンラインマッチで音声は送信しません",
     },
-    endLine: "オープンソース · 無料 · クロスプラットフォーム",
+    endLine: "ソース公開 · 無料 · クロスプラットフォーム",
     url: "github.com/zdxiaoda/Melotag",
   },
   "en-US": {
@@ -174,7 +174,7 @@ export const LANGUAGES: Record<LanguageCode, LanguageSpec> = {
       headline: "Edit locally. Organize in batches.",
       sub: "Tags stay on your device · Online matching does not upload audio",
     },
-    endLine: "Open source · Free · Cross-platform",
+    endLine: "Source-available · Free · Cross-platform",
     url: "github.com/zdxiaoda/Melotag",
   },
 };
