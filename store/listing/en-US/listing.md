@@ -56,7 +56,7 @@ Update text (2.0.0):
 • New Album match groups files by folder, previews the track mapping, and writes tags and cover art to the whole album.
 • Lyrics editor adds timestamp alignment (auto-align on open); the tag editor adds a Lyricist field.
 • New Save preview and minimize-to-tray on desktop.
-• Brand accent colors, semantic status and confidence colors, and faded-in dialogs.
+• Visual refresh: redrawn icons, card layout, built-in transitions, and a bundled monospaced lyrics font.
 • Batch auto-match now picks the highest-confidence candidate across all sources.
 
 Historical update text (1.8.2):
